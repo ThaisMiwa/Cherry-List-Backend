@@ -30,6 +30,6 @@ public class Task {
 
     @CreationTimestamp
     @Column(nullable = false, updatable = false)
-    private LocalDateTime createAtDate;
+    private LocalDateTime createdAt;
 
 }
